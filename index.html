@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Typing speed test</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header></header>
+    <main>
+      <div id="container">
+        <h1 id="heading">TYPING SPEED TEST</h1>
+        <div id="smart">
+          <div id="instructions">
+            <h2 id="instructions_headline">Instructions</h2>
+            <ol id="written_instructions">
+              <li>Read the text</li>
+              <li>Start typing in the text area</li>
+              <li>Timer starts automatically when you start typing</li>
+              <li>
+                Type in your max speed to accurately measure your Words Per
+                Minute
+              </li>
+            </ol>
+          </div>
+          <div id="text_shown">
+            <p id="text_content">Loading text...</p>
+          </div>
+          <div id="extra">
+            <div id="timer">
+              <h2 id="timerid">Timer: <span id="timer2">60 </span>seconds</h2>
+            </div>
+            <div id="wpm">
+              <h2 id="wpmid">WPM: <span id="wpm_meter">0</span></h2>
+            </div>
+            <div id="accuracy">
+              <h2>Accuracy:<span id="accuracy_percent">100</span>%</h2>
+            </div>
+          </div>
+        </div>
+        <div id="typing_area">
+          <textarea
+            id="user_input"
+            placeholder="Start typing here..."
+          ></textarea>
+        </div>
+      </div>
+    </main>
+  </body>
+  <script src="script.js"></script>
+</html>
